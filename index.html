@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Master.css">
+    <title>library management system</title>
+</head>
+<body>
+    <div class="continer-1">
+    <h1 class="lib-name">library management system</h1>
+    <div>
+        <input type="text" id ="search-input" placeholder="enter author or title..."/>
+        <div class="dropdown">
+            <label id="all-category">all category:</label>
+            <select id="categoryFilter" id="dropdown">
+            <option value="all">all</option>
+            <option value="react basic">react basic</option>
+            <option value="laravel basic">laravel basic</option>
+            <option value="flutter basic">flutter basic</option>
+            <option value="angular basic"> angular basic</option>
+            <option value="ui/ux basic"> ui/ux basic</option>
+        </select>
+        </div>
+    </div> 
+    <div id="book-container"></div>
+    </div>
+    <script src="javascribt.js"></script> 
+</body>
+</html>
