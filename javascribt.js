@@ -15,6 +15,9 @@ class Book {
     displayInfo(){
         return `category: ${this.category}, author: ${this.author}, title: ${this.title} ${this.#isAvailable ? 'available' : 'not available'}`;
     }
+    getlocation(){
+        throw new Error ('this book have not location yet');
+    }
 }
 
 class RefrenceBook extends Book {
@@ -24,6 +27,9 @@ class RefrenceBook extends Book {
     }
     displayInfo(){
         return super.displayInfo()+`  location: ${this.locationcode}`;
+    }
+    getlocation(){
+        return this.locationcode;
     }
 }
 
